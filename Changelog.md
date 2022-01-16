@@ -1,4 +1,4 @@
-# # Update 2022-01-16
+# Update 2022-01-16
 
 - Removed the installation function for packages and other system wide changes
 
@@ -284,7 +284,7 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-# # Update 2019-09-10
+# Update 2019-09-10
 
 - fixed a problem with service files.
 - fixed script being encoded in dos encoding
@@ -295,7 +295,7 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-# # Update 2019-07-09
+# Update 2019-07-09
 
 - fixed a problem with service files on ubuntu.
 
@@ -305,7 +305,7 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-# # Update 2019-08-20
+# Update 2019-08-20
 
 - fixed script execution when service inactive
 - fixed delete old backup function so now it actually deletes empty folders and old files

@@ -1,4 +1,4 @@
-# Update 2022-01-16
+# # Update 2022-01-16
 
 - Removed the installation function for packages and other system wide changes
 
@@ -16,14 +16,14 @@
 
 -------------------------
 
-Update 2020-12-09
+# Update 2020-12-09
 
 - install_packages will now install wine-stable instead of wine-staging for Ubuntu and Debian
 - added support for Ubuntu 20.10 (Groovy Gorilla)
 
 -------------------------
 
-Update 2020-07-22
+# Update 2020-07-22
 
 - fixed systemd service bugs
 
@@ -31,7 +31,7 @@ Existing users need to stop the server and rebuild the service files with -rebui
 
 -------------------------
 
-Update 2020-07-10
+# Update 2020-07-10
 
 - added log files generation about wine errors
 - tmux config will now be auto generated before service start and deleted after service stop. No rebuilds required for tmux
@@ -43,21 +43,21 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2020-06-18
+# Update 2020-06-18
 
 - added Debian 10 (Buster) support
 - added error message if trying to install packages on non supported distro
 
 -------------------------
 
-Update 2020-06-18
+# Update 2020-06-18
 
 - added Debian 10 (Buster) support
 - added error message if trying to install packages on non supported distro
 
 -------------------------
 
-Update 2020-05-11
+# Update 2020-05-11
 
 - fixed a command in the systemd service files
 
@@ -68,11 +68,11 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2020-05-02
+# Update 2020-05-02
 
 - updated Ubuntu 20.04 LTS support (wine repo)
 
-Update 2020-04-24
+# Update 2020-04-24
 
 - added Ubuntu 20.04 LTS support
 - added -diag argument for quick and easy basic script diagnostics
@@ -81,7 +81,7 @@ Update 2020-04-24
 
 -------------------------
 
-Update 2020-04-10
+# Update 2020-04-10
 
 - added multi-instance support
 - added -add_server argumant to add more server instances
@@ -89,19 +89,19 @@ Update 2020-04-10
 
 -------------------------
 
-Update 2020-03-26
+# Update 2020-03-26
 
 - fixed config file generation during installation for email and discord notifications
 
 -------------------------
 
-Update 2020-03-01
+# Update 2020-03-01
 
 - fixed script log deletion
 
 -------------------------
 
-Update 2020-02-27
+# Update 2020-02-27
 
 - fixed permissions issue when using -install function
 - fixed -install_packages function overriding ubuntu sources.list file
@@ -111,7 +111,7 @@ Update 2020-02-27
 
 -------------------------
 
-Update 2020-02-05
+# Update 2020-02-05
 
 - fixed -help asking for username and thinking it's in installation mode
 - fixed Arch Linux package installation
@@ -125,13 +125,13 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2020-02-03
+# Update 2020-02-03
 
 - fixed bug that affected reading configuration from file and assigning it to the correct variables
 
 -------------------------
 
-Update 2020-02-03
+# Update 2020-02-03
 
 - added support for Ubuntu 18.04 (see known issues)
 - reworked script log functions (create log structure and delete)
@@ -139,20 +139,20 @@ Update 2020-02-03
 
 -------------------------
 
-Update 2020-01-31
+# Update 2020-01-31
 
 - fixed some username examples being displayed wrong
 
 -------------------------
 
-Update 2020-01-31
+# Update 2020-01-31
 
 - fixed check if multiple script instances running
 - fixed check for executing functions/arguments to allow notification sending
 
 -------------------------
 
-Update 2020-01-30
+# Update 2020-01-30
 
 - added check for executing functions/arguments to only allow -install and -install_packages functions to be allowed to run with sudo or as root
 - added check for executing functions/arguments to allow notification sending functions to run along side another instance of the script
@@ -161,21 +161,21 @@ Update 2020-01-30
 
 -------------------------
 
-Update 2020-01-21
+# Update 2020-01-21
 
 - fixed start function not allowing start if server crashed or failed before
 - start function will now ask if the user wishes to start the server even if it crashed earlier
 
 -------------------------
 
-Update 2020-01-15
+# Update 2020-01-15
 
 - added config file check (adds missing settings to the config file if script introduces new configurable features)
 - fixed multiple rebuild functions not properly detecting if the server is running and not allowing rebuilds
 
 -------------------------
 
-Update 2020-01-14
+# Update 2020-01-14
 
 - fixed change branch function
 - fixed rebuild_prefix function
@@ -183,7 +183,7 @@ Update 2020-01-14
 
 -------------------------
 
-Update 2020-01-13
+# Update 2020-01-13
 
 - fixed discord configuration in installation (was displaying email instead of discord)
 - integrated update script to the script itself
@@ -191,19 +191,19 @@ Update 2020-01-13
 
 -------------------------
 
-Update 2020-01-09
+# Update 2020-01-09
 
 - fixed -install_packages function. Said function was not detecting the distro correctly and in turn not installing the required packages.
 
 -------------------------
 
-Update 2020-01-08
+# Update 2020-01-08
 
 - added minimal discord integration. The script can now send messages using the discord webhook api on events like crashes, game updates, server startup and shutdown. Server admins can use multiple webhooks if they so desire.
 
 -------------------------
 
-Update 2019-12-24
+# Update 2019-12-24
 
 - added enable services function (to enable all services to run the server, read from the config file)
 - added disable services function (to disable all services to run the server, the server will not startup automaticly anymore)
@@ -211,7 +211,7 @@ Update 2019-12-24
 
 -------------------------
 
-Update 2019-11-24
+# Update 2019-11-24
 
 - fixed rebuild functions printing out wrong information
 - fixed force update function in the update script (updates main script from github)
@@ -223,7 +223,7 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2019-11-11
+# Update 2019-11-11
 
 - small systemd service changes
 - added function to implement command aliases for ease of use (execute the script with the -help argument for more info)
@@ -236,13 +236,13 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2019-01-11
+# Update 2019-01-11
 
 - fixed package installation for arch linux. No rebuilds required.
 
 -------------------------
 
-Update 2019-10-26
+# Update 2019-10-26
 
 - added a function to detect a failed steam login and ask the user for their credentials again
 - added the commands wrapper script
@@ -250,7 +250,7 @@ Update 2019-10-26
 
 -------------------------
 
-Update 2019-08-10
+# Update 2019-08-10
 
 - fixed a few bugs in the systemd service files and added a new service for piping the console output to multiple processes
 
@@ -261,7 +261,7 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2019-10-05
+# Update 2019-10-05
 
 - migrated from screen to tmux due to some limitations in screen.
 
@@ -274,7 +274,7 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2019-09-13
+# Update 2019-09-13
 
 - modified service files (for ramdisk) so the mkdir service starts before the main service (if the main is executed by the user himself or the systemd service daemon)
 
@@ -284,7 +284,7 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2019-09-10
+# # Update 2019-09-10
 
 - fixed a problem with service files.
 - fixed script being encoded in dos encoding
@@ -295,7 +295,8 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2019-07-09
+# # Update 2019-07-09
+
 - fixed a problem with service files on ubuntu.
 
 Existing users need to update the script and execute the following paramerers to rebuild updated functions:
@@ -304,7 +305,7 @@ Existing users need to update the script and execute the following paramerers to
 
 -------------------------
 
-Update 2019-08-20
+# # Update 2019-08-20
 
 - fixed script execution when service inactive
 - fixed delete old backup function so now it actually deletes empty folders and old files

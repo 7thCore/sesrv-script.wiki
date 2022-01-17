@@ -1,0 +1,30 @@
+# First time configuration
+
+There's really not much to do with the first configuration of the script appart from a simple login and command execution
+
+# User login and script configuration
+
+Login to the sesrv user, run the script and follow the instructions:
+
+```
+sesrv-script install
+```
+
+# Manual configuration
+
+These are the default values for the script configuration:
+
+```
+/srv/sesrv/config/sesrv-script.conf
+```
+```
+script_tmpfs=0
+script_commands=0
+script_bckp_delold=14
+script_log_delold=7
+script_log_game_delold=7
+script_dump_game_delold=7
+script_timeout_save=120
+```
+
+-------------------------

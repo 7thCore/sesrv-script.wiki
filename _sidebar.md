@@ -24,6 +24,8 @@
 
 [[Email configuration]]
 
+[[Create world]]
+
 [[Changelog]]
 
 [[Nspawn]]

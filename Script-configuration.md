@@ -20,11 +20,10 @@ These are the default values for the script configuration:
 ```
 script_tmpfs=0
 script_commands=0
-script_bckp_delold=14
+script_bckp_delold=7
 script_log_delold=7
 script_log_game_delold=7
 script_dump_game_delold=7
-script_timeout_save=120
 ```
 
 -------------------------

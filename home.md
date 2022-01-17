@@ -35,6 +35,8 @@ This script creates a new non-sudo enabled user.. It installs systemd services f
 
 [[Email configuration]]
 
+[[Create world]]
+
 [[Changelog]]
 
 [[Nspawn]]

@@ -1,5 +1,7 @@
 This is optional. You can skip this and the script will use it's default values (discord integration being disabled).
 
+You can run this function again to reconfigure, enable or disable Discord integration.
+
 -------------------------
 
 # Using the script
@@ -7,7 +9,7 @@ This is optional. You can skip this and the script will use it's default values 
 Login to the sesrv user, run the script and follow the instructions:
 
 ```
-sesrv install_discord
+sesrv-script install_discord
 ```
 
 -------------------------

@@ -24,7 +24,7 @@ All the required packages are listed as dependacies in the script package and th
 
 ```
 sudo -i -u sesrv
-sesrv-script install
+sesrv-script config_script
 ```
 
 -------------------------

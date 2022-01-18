@@ -1,5 +1,7 @@
 This is optional. You can skip this and the script will use it's default values (SteamCMD integration being disabled).
 
+You can run this function again to reconfigure, enable or disable SteamCMD integration.
+
 -------------------------
 
 # Using the script
@@ -7,7 +9,7 @@ This is optional. You can skip this and the script will use it's default values 
 Login to the sesrv user, run the script and follow the instructions:
 
 ```
-sesrv install_steam
+sesrv-script install_steam
 ```
 
 -------------------------
@@ -34,7 +36,7 @@ steamcmd_beta_branch_name=none
 You can download the game with SteamCMD by executing the following command:
 
 ```
-steamcmd +login anonymous +force_install_dir /srv/sesrv/server/drive_c/Games/SpaceEngineersDedicated +app_update 298740 validate +quit
+steamcmd +@sSteamCmdForcePlatformType windows +force_install_dir /srv/sesrv/server/drive_c/Games/SpaceEngineersDedicated +login anonymous +app_update 298740 validate +quit
 ```
 
 -------------------------

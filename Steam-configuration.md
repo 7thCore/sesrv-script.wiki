@@ -9,7 +9,7 @@ You can run this function again to reconfigure, enable or disable SteamCMD integ
 Login to the sesrv user, run the script and follow the instructions:
 
 ```
-sesrv-script install_steam
+sesrv-script config_steam
 ```
 
 -------------------------

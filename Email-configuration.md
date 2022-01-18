@@ -11,7 +11,7 @@ To use the email function for instance with a gmail account you have to enable t
 Run the script with root privliges and follow the instructions:
 
 ```
-sudo sesrv-script install_email
+sudo sesrv-script config_email
 ```
 
 -------------------------

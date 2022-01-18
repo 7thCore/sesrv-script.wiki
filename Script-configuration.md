@@ -7,7 +7,7 @@ There's really not much to do with the first configuration of the script appart 
 Login to the sesrv user, run the script and follow the instructions:
 
 ```
-sesrv-script install
+sesrv-script config_steam
 ```
 
 # Manual configuration

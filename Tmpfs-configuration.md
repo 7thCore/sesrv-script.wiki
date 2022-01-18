@@ -9,7 +9,7 @@ You can run this function with root privileges so the script can add the tmpfs l
 Run the script with root privliges and follow the instructions:
 
 ```
-sudo sesrv-script install_tmpfs
+sudo sesrv-script config_tmpfs
 ```
 
 -------------------------

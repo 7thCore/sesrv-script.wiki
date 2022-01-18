@@ -9,7 +9,7 @@ You can run this function again to reconfigure, enable or disable Discord integr
 Login to the sesrv user, run the script and follow the instructions:
 
 ```
-sesrv-script install_discord
+sesrv-script config_discord
 ```
 
 -------------------------

@@ -23,7 +23,7 @@ For details and manual instructions on each of these functions check the wiki.
 
 # Game specific tweaks
 
-* World and config files
+## World and config files
 
 The easiest way to do this is to just generate them locally and copy them over to the server, this can be done by using the dedicated server tool on your windows box, the tool is located in
 
@@ -44,10 +44,6 @@ Copy the files with the `Saves` folder to the following directory on your Linux 
 ```
 /srv/sesrv/server/drive_c/users/sesrv/Application\ Data/SpaceEngineersDedicated/01
 ```
-
--------------------------
-
-* Essential world tweaks
 
 You'll have to change the `<LoadWorld>` tag in `SpaceEngineers-Dedicated.cfg` so it point to the correct directory.
 

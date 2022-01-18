@@ -8,11 +8,11 @@
 | `status` | Display status of server. |
 |||
 | Configuration and installation: ||
-| `install` | Installs all the needed configuration for the script to run, the wine prefix and the game. |
-| `install_steam` | Configures steamcmd, automatic updates and installs the game server files. |
-| `install_discord` | Configures discord integration. |
-| `install_email` | Configures email integration. Due to postfix configuration files being in /etc this has to be executed as root. |
-| `install_tmpfs` | Configures tmpfs/ramdisk. Due to it adding a line to /etc/fstab this has to be executed as root. |
+| `config_script` | Configures the script, enables the systemd services and installs the wine prefix. |
+| `config_steam` | Configures steamcmd, automatic updates and installs the game server files. |
+| `config_discord` | Configures discord integration. |
+| `config_email` | Configures email integration. Due to postfix configuration files being in /etc this has to be executed as root. |
+| `config_tmpfs` | Configures tmpfs/ramdisk. Due to it adding a line to /etc/fstab this has to be executed as root. |
 |||
 | Server services managment: ||
 | `add_server` | Adds a server instance. |

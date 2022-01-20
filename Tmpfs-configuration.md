@@ -47,7 +47,7 @@ script_tmpfs=1
 Reload user services:
 
 ```
-sesrv reload_services
+sesrv-script reload_services
 ```
 
 -------------------------

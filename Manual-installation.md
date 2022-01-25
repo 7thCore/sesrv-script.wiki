@@ -63,7 +63,7 @@ systemctl start user@$(id -u sesrv).service
 
 ```
 sudo -i -u sesrv
-isrsrv-script config_script
+sesrv-script config_script
 ```
 
 -------------------------

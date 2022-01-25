@@ -7,7 +7,7 @@ There's really not much to do with the first configuration of the script appart 
 Login to the sesrv user, run the script and follow the instructions:
 
 ```
-sesrv-script config_steam
+sesrv-script config_script
 ```
 
 # Manual configuration
@@ -19,11 +19,10 @@ These are the default values for the script configuration:
 ```
 ```
 script_tmpfs=0
-script_commands=0
 script_bckp_delold=7
 script_log_delold=7
 script_log_game_delold=7
-script_dump_game_delold=7
+script_update_ignore_failed_startups=0
 ```
 
 -------------------------

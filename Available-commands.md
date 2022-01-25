@@ -42,7 +42,7 @@
 | `change_branch` | Changes the game branch in use by the server (public,experimental,legacy and so on). |
 |||
 | Game specific functions: ||
-| `delete_save` | Delete the server's save game with the option for deleting/keeping the server.json and other server files. |
+| `delete_save <server number>` | Delete the server's save game with the option for deleting/keeping the server.json and other server files. |
 |||
 | Wine functions: ||
 | `rebuild_prefix` | Reinstalls the wine prefix. Usefull if any wine prefix updates occoured. |

@@ -5,11 +5,10 @@ Log in to your server with ssh and execute:
 git clone https://github.com/7thCore/sesrv-script
 ```
 
-Copy the two sesrv scripts to /usr/bin
+Copy the sesrv script to /usr/bin
 
 ```
 cp ./sesrv-script.bash /usr/bin/sesrv-script
-cp ./sesrv-commands.bash /usr/bin/sesrv-commands
 ```
 
 # User and folder structure creation

@@ -34,17 +34,7 @@ tmpfs				   /srv/sesrv/tmpfs		tmpfs		   rw,size=8G,uid=<user-id>,mode=0777	0 0
 
 The size value is for the size of your tmpfs/ramdisk. 8G is for 8 gigabytes.
 
-Change the value in the script configuration file to 1:
-
-```
-/srv/sesrv/config/sesrv-script.conf
-```
-
-```
-script_tmpfs=1
-```
-
-Reload user services:
+Reload user services as the sesrv user:
 
 ```
 sesrv-script reload_services

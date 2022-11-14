@@ -42,7 +42,7 @@ C:\Users\sesrv\AppData\Roaming\SpaceEngineersDedicated\Default\
 Copy the files with the `Saves` folder to the following directory on your Linux server. The script now has multi instance support (defaut instance is 01)
 
 ```
-/srv/sesrv/server/drive_c/users/sesrv/Application\ Data/SpaceEngineersDedicated/01
+/srv/sesrv/server/drive_c/Games/SpaceEngineersDedicated_Save/01
 ```
 
 You'll have to change the `<LoadWorld>` tag in `SpaceEngineers-Dedicated.cfg` so it point to the correct directory.
@@ -50,13 +50,13 @@ You'll have to change the `<LoadWorld>` tag in `SpaceEngineers-Dedicated.cfg` so
 If the Save folder is located in
 
 ```
-/sesrv/sesrv/server/drive_c/users/sesrv/Application\ Data/SpaceEngineersDedicated/01/Saves/Star System
+/sesrv/sesrv/server/drive_c/Games/SpaceEngineersDedicated_Save/01/Saves/Star System
 ```
 
 the `<LoadWorld>` tag must look like this:
 
 ```
-<LoadWorld>C:\Users\sesrv\Application Data\SpaceEngineersDedicated\01\Saves\Star System</LoadWorld>
+<LoadWorld>C:\Games\SpaceEngineersDedicated_Save\01\Saves\Star System</LoadWorld>
 ```
 
 You still need to use windows paths and backshlashes in the `SpaceEngineers-Dedicated.cfg` file.

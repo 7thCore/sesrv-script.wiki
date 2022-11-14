@@ -1,5 +1,13 @@
 # Update 2022-11-14
 
+- Updated Debian package
+- updated wine vcrun to 2019
+- wiki update
+
+-------------------------
+
+# Update 2022-11-14
+
 - Readme update
 
 -------------------------
